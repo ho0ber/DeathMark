@@ -1,7 +1,8 @@
 ## Interface: 16001
 ## Title: DeathMark
 ## Notes: Marks your target's unit frame when Shadow Word: Death would kill it, based on the damage on the spell's tooltip.
-## Version: 0.1.0
+## IconTexture: Interface\Icons\Spell_Shadow_DemonicFortitude
+## Version: 0.1.1
 ## SavedVariables: DeathMarkDB
 ## SavedVariablesPerCharacter: DeathMarkCharDB
 
